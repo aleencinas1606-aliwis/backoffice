@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Alejandra Encinas Ayala</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portaf.css">
+
+    <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <div class="spotlights">
+        <div class="spotlight left"></div>
+        <div class="spotlight right"></div>
+    </div>
+
+    <div class="fireworks-container"></div>
+
+    <nav class="navbar">
+        <strong class="logo">PORTAFOLIO </strong>
+        <a href="mailto:alejandra.encinas267702@potros.itson.edu.mx" class="correo-elegante">
+            <span class="icono-correo">✉</span> alejandra.encinas267702@potros.itson.edu.mx
+        </a>
+    </nav>
+
+    <header class="hero">
+        <div class="tarjeta-bp hero-card">
+            <span class="badge-estreno">EN CARTELERA</span>
+
+            <h1 id="titulo-animado">ALEJANDRA ENCINAS AYALA</h1>
+            <h2>Portafolio de Proyectos Web</h2>
+            <p class="subtitulo">
+                Bienvenido a mi espacio de desarrollo... Explora cada proyecto como un estreno en cartelera, creados y administrados desde mi Backoffice.
+            </p>
+            <div class="botones-enlaces">
+                <a class="btn-secundario" href="https://github.com/aleencinas1606-aliwis?tab=repositories" target="_blank">Mis Repositorios</a>
+                <a class="btn-secundario" href="https://github.com/aleencinas1606-aliwis/backoffice" target="_blank">Repo Backoffice</a>
+                <a class="btn-secundario" href="https://github.com/aleencinas1606-aliwis/Pagina-de-Bp_Pagina-web-Fetch-API" target="_blank">Web Fetch API</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-proyectos">
+        <div class="header-cartelera">
+            <h2 class="titulo-seccion"> Mis Estrenos (Proyectos)</h2>
+            <div class="controles-cine">
+                <button id="btn-prev" class="btn-cine" aria-label="Anterior">Anterior</button>
+                <button id="btn-next" class="btn-cine" aria-label="Siguiente">Siguiente</button>
+            </div>
+        </div>
+
+        <div class="cinema-track-wrapper">
+            <div id="projects" class="cinema-carousel">
+                <p class="mensaje-carga">Cargando cartelera de proyectos...</p>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="portafolio.js"></script>
+</body>
+</html>
+
+
+
+
