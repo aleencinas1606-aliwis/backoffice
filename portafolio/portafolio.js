@@ -78,7 +78,7 @@ window.addEventListener('DOMContentLoaded', async () => {
 const divProjects = document.getElementById('projects');
 async function refresh() {
     try {
-        const request = await projects.getPublicProjects("00000267702");
+        const request = await projects.getPublicProjects("267702");
         const projectList = Array.isArray(request) ? request : request?.projects;
 
         if (projectList && projectList.length > 0) {
