@@ -40,6 +40,14 @@ form {
     border: 1px solid #faa0cd; 
 }
 
+.titulo-seccion{
+    color: #500730; 
+    margin-bottom: 5px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
 h2 {
     color: #faa0cd; 
     margin-bottom: 5px;
